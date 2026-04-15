@@ -1,0 +1,64 @@
+{
+  "categories": {
+    "Groceries": {
+      "description": "Supermarkets and food shops",
+      "sub_categories": ["Supermarket", "Convenience Store", "Online Grocery", "Specialist Food"]
+    },
+    "Food & Drink": {
+      "description": "Restaurants, cafes, and takeaways",
+      "sub_categories": ["Coffee Shop", "Fast Food", "Restaurant", "Bakery", "Pub & Bar", "Takeaway"]
+    },
+    "Transport": {
+      "description": "Travel and getting around",
+      "sub_categories": ["Public Transport", "Ride Hailing", "Train", "Parking", "Taxi"]
+    },
+    "Online Retail": {
+      "description": "Online shopping and marketplaces",
+      "sub_categories": ["General Marketplace", "Electronics", "Fashion", "Specialist"]
+    },
+    "Delivery": {
+      "description": "Food and parcel delivery services",
+      "sub_categories": ["Food Delivery", "Parcel Delivery"]
+    },
+    "Subscriptions": {
+      "description": "Recurring digital services and memberships",
+      "sub_categories": ["Streaming Video", "Streaming Music", "Cloud Storage", "Gaming", "Fitness", "Software"]
+    },
+    "Fuel": {
+      "description": "Petrol stations and EV charging",
+      "sub_categories": ["Petrol Station", "EV Charging"]
+    },
+    "Fashion & Clothing": {
+      "description": "Clothes, shoes, and accessories",
+      "sub_categories": ["High Street", "Sportswear", "Online Fashion", "Department Store"]
+    },
+    "Home & Electronics": {
+      "description": "Household goods, DIY, and tech",
+      "sub_categories": ["Electronics", "Home & Garden", "DIY", "Department Store", "Furniture"]
+    },
+    "Utilities": {
+      "description": "Energy, water, broadband, and mobile",
+      "sub_categories": ["Energy", "Water", "Broadband & TV", "Mobile"]
+    },
+    "Health & Beauty": {
+      "description": "Pharmacies, opticians, and personal care",
+      "sub_categories": ["Pharmacy", "Optician", "Health Services"]
+    },
+    "Entertainment": {
+      "description": "Cinema, events, and leisure",
+      "sub_categories": ["Cinema", "Events & Tickets", "Leisure"]
+    },
+    "Charity": {
+      "description": "Donations and charitable payments",
+      "sub_categories": ["Donation"]
+    },
+    "Financial Services": {
+      "description": "Bank charges, interest, and transfers",
+      "sub_categories": ["Bank Fee", "Interest", "Transfer", "ATM", "Foreign Transaction", "Insurance"]
+    },
+    "Government & Public": {
+      "description": "Council tax, HMRC, NHS, and public services",
+      "sub_categories": ["Tax", "Healthcare", "Licensing"]
+    }
+  }
+}
